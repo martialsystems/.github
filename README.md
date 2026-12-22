@@ -12,4 +12,4 @@ Lane writeups (locked summaries, not indexes):
 - Temp: https://gist.github.com/martialsystems/e5de316dbb5f672573906572730e3735
 - Re-TRAC: https://gist.github.com/martialsystems/1b6d686320adea674727af588e77bf80
 
-MIT. Martial Systems LLC.
+MIT + NO CLAUDE License (MITNC-1.0). Martial Systems LLC.
